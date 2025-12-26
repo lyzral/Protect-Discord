@@ -1,0 +1,110 @@
+{
+  "owners": [],
+  "whitelist": {
+    "roles": [],
+    "members": []
+  },
+  "botconfig": {
+    "allowBotAdd": true
+  },
+  "channelconfig": {
+    "enabled": false,
+    "mode": "selected",
+    "channels": [],
+    "allowedRoles": [],
+    "allowedMembers": [],
+    "antiCreate": false,
+    "antiDelete": false
+  },
+  "linkconfig": {
+    "enabled": false,
+    "allowedChannels": [],
+    "allowedRoles": [],
+    "allowedMembers": [],
+    "useTimeout": false,
+    "timeoutSec": 30
+  },
+  "pingconfig": {
+    "enabled": false,
+    "allowedRoles": [],
+    "allowedMembers": [],
+    "useTimeout": false,
+    "timeoutSec": 30
+  },
+  "logsconfig": {
+    "enabled": false,
+    "mode": "single",
+    "categoryName": "Protect Logs",
+    "channelId": "",
+    "channels": {},
+    "commandChannels": {}
+  },
+  "messageconfig": {
+    "enabled": false,
+    "limit": 3,
+    "durationSec": 5,
+    "timeoutSec": 30,
+    "useTimeout": false,
+    "bypassRoles": [],
+    "bypassMembers": []
+  },
+  "roleconfig": {
+    "enabled": false,
+    "allowedRoles": [],
+    "allowedMembers": [],
+    "antiCreate": false,
+    "antiDelete": false
+  },
+  "serconfig": {
+    "enabled": false,
+    "allowedRoles": [],
+    "allowedMembers": []
+  },
+  "limitconfig": {
+    "enabled": true,
+    "limits": {}
+  },
+  "permconfig": {
+    "enabled": false,
+    "allowedRoles": [],
+    "allowedMembers": [],
+    "blockedPerms": [
+      "ADMINISTRATOR",
+      "MANAGE_GUILD",
+      "MANAGE_ROLES",
+      "MANAGE_CHANNELS",
+      "BAN_MEMBERS",
+      "KICK_MEMBERS"
+    ]
+  },
+  "botprofile": {
+    "desiredBannerUrl": ""
+  },
+  "rolederoconfig": {
+    "enabled": false,
+    "allowedRoles": [],
+    "allowedMembers": [],
+    "antiCreate": false,
+    "antiDelete": false
+  },
+  "limitroleconfig": {
+    "enabled": true,
+    "limits": {}
+  },
+  "banconfig": {
+    "enabled": false,
+    "limit": 3,
+    "durationSec": 10,
+    "roleLimits": {},
+    "memberLimits": {},
+    "punishAlways": true
+  },
+  "kickconfig": {
+    "enabled": false,
+    "limit": 3,
+    "durationSec": 10,
+    "roleLimits": {},
+    "memberLimits": {},
+    "punishAlways": true
+  }
+}
